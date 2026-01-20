@@ -1,0 +1,92 @@
+*{
+    margin: 0px; 
+    padding: 0px;
+    box-sizing: border-box;
+}
+html,body{
+    width:100%;
+    height:100%;
+}
+
+#main{
+    width:100%;
+    height:100%;
+    background-color: rgb(22, 22, 22);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+        
+}
+
+#search{
+    padding:5px;
+    width: 220px;
+    height: 35px;
+    border-radius: 10px;
+    background-color: rgb(53, 52, 52);
+    color: white;
+    border: 1px solid #ccc; /* your own border */
+    outline: none;
+}
+#search:focus {
+    background-color: rgb(107, 105, 105);
+  outline: 7px solid rgb(39, 37, 45);
+}
+#search:focus::placeholder{
+    color: #fefefeac;
+}
+#cards{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    
+}
+
+.card{
+    position: relative;
+    margin-top: 40px;
+    width:180px;
+    height:280px;
+    border-radius: 30px;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: scale(1.04);
+}
+
+.bg-img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+    filter: blur(0.8px);
+}
+
+.bg-img:hover{
+    filter:blur(0px);
+
+}
+
+
+
+.content{
+    position: absolute;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:40%;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    padding:10px;
+    font-size: small;
+}
+    
+
+#no-result {
+  font-size: 18px;
+  margin-top: 20px;
+  font-weight: 500;
+}
